@@ -1039,37 +1039,11 @@ by step Python/Pandas commands)
 
 import pandas as pd
 import numpy as np
-data = {
-    "Age": [
-        "Young","Young","Middle","Old","Old","Old",
-        "Middle","Young","Young","Old","Young","Middle",
-        "Middle","Old"
-    ],
-    "Income": [
-        "High","High","High","Medium","Low","Low",
-        "Low","Medium","Low","Medium","Medium","Medium",
-        "High","Medium"
-    ],
-    "Married": [
-        "No","No","No","No","Yes","Yes",
-        "Yes","No","Yes","Yes","Yes","No",
-        "Yes","No"
-    ],
-    "Health": [
-        "Fair","Good","Fair","Fair","Fair","Good",
-        "Good","Fair","Fair","Fair","Good","Good",
-        "Fair","Good"
-    ],
-    "Class": [
-        "No","No","Yes","Yes","Yes","No",
-        "Yes","No","Yes","Yes","Yes","Yes",
-        "Yes","No"
-    ]
-}
+
 
 
 # Load CSV
-df = pd.DataFrame(data)   # change filename if needed
+df = pd.read_csv("path")   # change filename if needed
 
 
 # ---------- FREQUENCY TABLE FOR AGE ----------
